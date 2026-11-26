@@ -48,7 +48,7 @@ Ana skill'in [özneye göre Scale/Position seçimi](../../SKILL.md#choose-still-
 
 ## Çıktıda kontrol et
 
-Konuşma, koro veya sahne performansı içeren işlerde [etkinlik Reels akışını](../event-reels-workflow.md) oku. Tam konuşma cümlesi üstüne iç mekân görüntüsü bindirme, kesintisiz müzik altında yumuşak fon seviyesi, hareketli çift/grupta kadraj ve diskten açılan native proje kontrolü bu rehberdedir. Yeni açılış talebini güncel revizyondan al; önceki işte seçilen çocuk, bayrak, kalabalık veya sahne sırasını başka işe otomatik taşıma.
+Kutlama, konuşma veya sahne performansı içeren işlerde [etkinlik Reels akışını](../event-reels-workflow.md) oku. Ana hareketi tepkisiyle birlikte göster. Alkış, gülüş ve konuşma gibi çekim seslerine müzik içinde yer aç. HDR telefon görüntülerini SDR teslimde Rec.709’a dönüştür ve son MP4’te ten, parlak alan ve komşu planların renk uyumunu kontrol et. Yeni açılış talebini güncel revizyondan al; önceki işte seçilen çocuk, bayrak, kalabalık veya sahne sırasını başka işe otomatik taşıma.
 
 Kurgu uygulanmışsa her yeniden kadrajlanan çekimin ve fotoğraf hareketinin başını, ortasını ve sonunu; ayrıca hızlı aksiyonun kritik anını incele. Güzel kadraj, hareketin tamamında okunur özne, kenar boşluğu olmaması, çözünürlük ve komşu planla yön/renk uyumunu birlikte kontrol et. Native Scale/Position anahtarlarını düzenlenebilir tut.
 

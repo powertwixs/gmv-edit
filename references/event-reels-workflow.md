@@ -1,6 +1,6 @@
-# Event Reels: speech, continuous music and moving subjects
+# Event Reels: action, source sound and camera color
 
-Use with the parent skill and Reels submodule when the brief combines event footage, original speech and music. These notes come from local Premiere revisions completed in October 2026. They describe tested decisions and failure corrections; they do not establish one mandatory scene order, a default short duration or a promise of virality.
+Use with the parent skill and Reels submodule for event footage, speech or celebration sound, and music. The examples come from Premiere event edits. Choose the shot order and duration from the current brief and source material.
 
 ## Establish the current version and opening
 
@@ -13,13 +13,15 @@ Use with the parent skill and Reels submodule when the brief combines event foot
 
 Choose an opening that is readable immediately and fits the current brief. An occupied group, stage entrance, gesture or completed action can establish energy; no specific child, flag, drummer or crowd is a universal opener. Alternate purposeful wide/group, medium, detail and reaction views without repeating the same crop as though it were another camera.
 
+For a celebration, a readable detail can lead into the group and the main gesture. Place shorter setup cuts on audible beats, then hold the key action through its natural reaction. A real group photo can give the ending a moment to breathe when it adds something to the story. Use the approved brand outro when the brief calls for it.
+
 If speech carries the opening, preserve a complete thought. A J-cut can begin the sentence over relevant room/group footage, then reveal the speaker at the matching original source time. An L-cut can carry its end over a cutaway. Compute picture/voice source mapping explicitly so the visible mouth remains synchronized. Avoid cutting syllables or accelerating a sentence merely to satisfy a cap. Reduce redundant pictures or choose a shorter complete thought instead.
 
 For a user-authorized short Reel, choose one coherent music excerpt with a readable beginning and musical ending. Keep its order and speed. Treat the excerpt as one continuous bed unless the user asks for another musical structure. For an unspecified duration, the parent's complete-track rule still applies. A prior 59-second brief is scoped to that project or an explicitly continued series, not every future edit.
 
 ## Keep audio intentional
 
-- Use separate music and original-speech/performance stems. Decide which source sound serves each section; random camera audio appearing at every picture cut creates distracting starts and stops.
+- Use separate music and source-sound tracks. Choose the recorded applause, cheers or other sound that belongs to the action, keep it aligned to the visible event and lower the music smoothly so the moment reads clearly. Bring the music back after the reaction and shape its ending around the final image or approved outro. Avoid opening a different camera mic at every picture cut.
 - Under a sentence, lower the continuous music enough to understand the voice, then return smoothly to the musical level. Use gradual gain changes and short boundary fades appropriate to the material. Do not restart the song on each new shot or abruptly open and close the ambience.
 - In the tested short opening, music stayed continuous while one complete sentence played for 3.9 seconds. A roughly 17 dB reduction under that voice and a 0.5-second recovery worked for that recording. These are case values, not a preset for different voices or songs.
 - Prefer normal stereo WAV stems for native assembly when that route is verified. Check both rendered channels: a prior interchange route produced one-sided playback despite a nominal stereo container. Mono source speech may be centered intentionally; a stereo music bed should not lose a channel.
@@ -36,7 +38,9 @@ In one 3840x2160 to 1080x1920 case, 88.8889% filled the vertical height. Some ch
 
 ## Grade and verify the actual native output
 
-HLG/Dolby Vision camera footage can look wrong in an SDR workflow even when thumbnails appear plausible. Set and read back the intended sequence working color space, native tone mapping and gamut compression, then inspect exported skin, bright clothing and shadow detail. Color metadata tags alone do not transform HDR pixels. Use restrained per-shot correction rather than one aggressive grade across all lighting.
+For SDR delivery, confirm each camera's transfer function, then tone-map HDR footage to Rec.709 before evaluating the grade. Inspect a native export with the chosen color-management settings. If the native workflow yields inconsistent results, use verified Rec.709 edit intermediates, keep the camera originals and record the source ranges so the clips can be traced back. Changing color tags alone leaves the pixel values unchanged.
+
+Match exposure and white balance across adjacent shots first. Grade each lighting setup for natural skin and visibly lively colors, then inspect bright clothing, practical lights and shadow detail in the encoded draft. Keep a backlit subject or a bright phone shot readable without flattening the rest of the scene. Judge the grade at cuts as well as on isolated frames.
 
 Inspect a draft at all shot entries, representative middle/out frames and critical movements. Correct framing/occlusion before the final export. Technical equality between a render and mux does not detect a crop error shared by both.
 
