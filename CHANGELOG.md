@@ -1,5 +1,16 @@
 # Sürüm notları
 
+## Beta 0.1.4 — 28 Kasım 2026
+
+Paket sürümü `0.1.4-beta` · Git etiketi `v0.1.4-beta`
+
+- Marka Reels revizyonlarında izinli son kaynak karesi, net kaynak aralığı, mevcut şablon ve bulanık kapanışın kontrolü belgelendi.
+- Premiere'in kendi bulanıklaştırma efekti ve maske takibi için düzenlenebilir bir yöntem, güncel proje ile ona ait MP4'ü eşleştirme adımları eklendi.
+- Etkinlik Reels akışına çekim bazında Rec.709 renk eşleme, doğal kutlama sesi ve kullanıcının onayladığı renk ayarlarını kaydetme eklendi.
+- İlk kez etiketli pakete alınan SFX rehberi, kayıtlı ve sentezlenmiş ses ayrımı ile kaynak/lisans ve final ses doğrulamasını kapsar.
+
+Bu sürüm talimat ve referans güncellemesidir. Dört analiz aracı aynı sürümdedir.
+
 ## Beta 0.1.3 — 17 Kasım 2026
 
 Paket sürümü `0.1.3-beta` · Git etiketi `v0.1.3-beta`

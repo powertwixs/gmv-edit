@@ -9,7 +9,7 @@ Bu dosya GMV Edit'in gerektiğinde okunan alt modülüdür. Müzik odaklı etkin
 
 Kullanıcının güncel brief'i, ölçüleri, süre sınırı ve korunan bölümleri geçerlidir. “Reels” sözcüğü kendiliğinden kısa müzik kesiti izni veya 20/30 saniye sınırı oluşturmaz. Ana skill'in süre, kaynak koruma, düzenlenebilir proje ve doğrulama kuralları devam eder.
 
-Onaylı kurguda fiyat gizleme, sabit alt imza veya tekrar kullanılabilen kapanış istendiğinde [marka Reels şablonu rehberini](../brand-reels-template.md) kullan. Görsel revizyonu onaylı zaman çizelgesi ve ses üzerine uygula.
+Marka kurgusunda izinli kaynak sınırı, düzenlenebilir fiyat blur'u, sabit alt imza veya tekrar kullanılabilen kapanış istendiğinde [marka Reels şablonu rehberini](../brand-reels-template.md) kullan. Görsel revizyonu onaylı zaman çizelgesi ve ses üzerine uygula.
 
 ## Önce iyi kaynak açısını seç
 

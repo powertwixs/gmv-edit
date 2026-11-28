@@ -42,6 +42,8 @@ For SDR delivery, confirm each camera's transfer function, then tone-map HDR foo
 
 Match exposure and white balance across adjacent shots first. Grade each lighting setup for natural skin and visibly lively colors, then inspect bright clothing, practical lights and shadow detail in the encoded draft. Keep a backlit subject or a bright phone shot readable without flattening the rest of the scene. Judge the grade at cuts as well as on isolated frames.
 
+If the brief calls for the user's established look, find an approved reference or preset. Record the input transform, exact preset or LUT, intensity, and shot-level Lumetri adjustments when known. Keep the approved settings in the editable project and a short project note. Installed LUTs are candidates. Use the current brief and mark the established recipe pending when its settings are unavailable.
+
 Inspect a draft at all shot entries, representative middle/out frames and critical movements. Correct framing/occlusion before the final export. Technical equality between a render and mux does not detect a crop error shared by both.
 
 Save the delivery project, then independently reload its sequence into a separate QA project or reopen safely. Match active project and sequence explicitly when multiple documents are open. Check source links, exact in/out/start/end, speed, stereo stems, grade and Motion samples against the final plan. Full MP4 decode, black-frame search, dimensions/FPS/frame count, loudness/peak and audio correlation complement visual review; none replaces the others.

@@ -1,10 +1,16 @@
-# GMV Edit — Beta 0.1.3
+# GMV Edit — Beta 0.1.4
 
-Release: **Beta 0.1.3** (`0.1.3-beta`).
+Release: **Beta 0.1.4** (`0.1.4-beta`).
 
 An open-source agent skill for music-led game music videos, live-action Reels and reference-driven footage editing. It combines bass/action timing, shot continuity, original drawn accents and editable Adobe workflows.
 
 This is a skill with instructions and analysis helpers, not a trained model, Adobe plugin or automatic one-click video editor.
+
+## Beta 0.1.4 yenilikleri
+
+- [Marka Reels akışı](references/brand-reels-template.md) kaynak kesme sınırını kare bazında doğrulamayı, yerleşmiş net bir kaynak bölümü seçmeyi ve Premiere'de düzenlenebilir bulanıklaştırmayı kapsar.
+- [Etkinlik Reels akışı](references/event-reels-workflow.md) çekim bazlı Rec.709 renk eşleme ve gerçek kutlama sesini sürekli müzikle birleştirmeyi kapsar. Kullanıcıya ait bir renk tarifi varsa referansı ve uygulanabilir ayarları kaydet.
+- [SFX rehberi](references/sfx-sourcing-and-listening.md) kayıtlı sesleri seçme, kaynak ve lisans doğrulaması, cue zamanlama ve son ses kontrolünü kapsar.
 
 ## Beta 0.1.3 yenilikleri
 
