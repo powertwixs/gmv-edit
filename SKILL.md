@@ -2,10 +2,10 @@
 name: gmv-edit
 description: Analyze GMV, Arcane, Jinx and game music video references and edit raw footage to music. Use for reference breakdowns, bass/action synchronization, lyric-aware shot choices, pacing, original drawn accents, native Adobe effects, music-led Reels with live footage/photos, and branding revisions to approved Reels, while preserving editable sources. Do not use for unrelated slide shows or avatar videos.
 metadata:
-  version: "0.1.4-beta"
+  version: "0.1.5-beta"
 ---
 
-# GMV Edit — Beta 0.1.4
+# GMV Edit — Beta 0.1.5
 
 Build a music-led sequence from inspected raw footage. Transfer the reference's timing, action continuity, and transition behavior to the user's subject. Reference movies provide editing evidence; they are not footage to insert unless the user requests it.
 
@@ -118,3 +118,5 @@ For native Premiere implementation pitfalls, load [Adobe notes](references/adobe
    Verify the saved delivery file independently of the live timeline: reopen it safely or import its saved sequence into a separate QA project. Recheck original links, in/out, speed, audio channels and first/middle/last Motion values against the final plan. Valid project XML alone does not prove saved native behavior. Keep the final plan synchronized with manual revisions so an older generator cannot restore rejected selections.
 
 Report only what was verified. A valid XML/media-link check alone does not prove a native render; an inspected contact sheet does not prove uninterrupted playback.
+
+For brand work going to publication or a portfolio, use the [release and portfolio checks](references/release-and-portfolio.md). Keep the rendered-video approval, caption approval, and observed publication state separate.

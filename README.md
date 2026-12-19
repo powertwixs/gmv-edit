@@ -1,10 +1,14 @@
-# GMV Edit — Beta 0.1.4
+# GMV Edit — Beta 0.1.5
 
-Release: **Beta 0.1.4** (`0.1.4-beta`).
+Release: **Beta 0.1.5** (`0.1.5-beta`).
 
 An open-source agent skill for music-led game music videos, live-action Reels and reference-driven footage editing. It combines bass/action timing, shot continuity, original drawn accents and editable Adobe workflows.
 
 This is a skill with instructions and analysis helpers, not a trained model, Adobe plugin or automatic one-click video editor.
+
+## Beta 0.1.5 yenilikleri
+
+- [Yayın ve portföy kontrolü](references/release-and-portfolio.md): video ve metin onayı ayrı izlenir; yayın öncesi görsel tekrar kontrol edilir; portföye yalnız son onaylı işler alınır.
 
 ## Beta 0.1.4 yenilikleri
 

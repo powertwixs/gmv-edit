@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## Beta 0.1.5 — 19 Aralık 2026
+
+Paket sürümü `0.1.5-beta`.
+
+- Reels tesliminde teknik kontrolü, açık onayı, planlamayı ve doğrulanmış yayını ayıran kontrol listesi eklendi.
+- Yayın öncesi görsel tekrar kontrolü, düzenlenebilir kaynak teslimi ve son onaylı portföy seçkisi netleştirildi.
+- Talimat ve referans güncellemesi; Python analiz araçları değişmedi.
+
 ## Beta 0.1.4 — 28 Kasım 2026
 
 Paket sürümü `0.1.4-beta` · Git etiketi `v0.1.4-beta`
